@@ -10360,6 +10360,7 @@
 [23462,26,1,"Knockout Kings 2002"],
 [23463,26,1,"Monsters, Inc."],
 [23467,12,0,"Yu-gi-oh! Dark Duel Stories"],
+[23469,26,1,"K-1 World Grand Prix 2001"],
 [23472,0,1,"Goosebumps: The Game"],
 [23475,11,0,"Maniac Racers Advance"],
 [23476,29,1,"Phineas and Ferb: Day of Doofenshmirtz"],
@@ -27725,8 +27726,8 @@
 [431712,41,1,"Radio Rain"],
 [431718,41,1,"The Botanist and the Translator"]
 ],
-"generated_at":"2026-11-28T07:59:14+00:00",
+"generated_at":"2026-11-29T09:48:28+00:00",
 "platforms":["3ds","atari2600","atari5200","atari7800","atomiswave","dos","dreamcast","gameandwatch","gamecube","gamegear","gb","gba","gbc","jaguar","lynx","mame","mastersystem","megadrive","model2","model3","n64","naomi","nes","ngp","ngpc","pokemini","ps2","ps3","psp","psvita","psx","saturn","sega32x","megacd","sg1000","snes","switch","triforce","vectrex","virtualboy","wii","windows","wswan","wswanc","xbox","xbox360","n64dd","nds","wiiu","ps4","xboxone","xboxseriesx","ps5","meta-quest-2","teknoparrot","famicom","fds","sfam","satellaview","casloopy","ngage","switch2","3do","meta-quest","psvr","psvr2","meta-quest-3"],
-"stats":{"duplicates_collapsed":134,"owned":7921,"rows":323992,"skipped_no_igdb_id":565,"trash":296269,"wishlist":19802},
+"stats":{"duplicates_collapsed":134,"owned":7921,"rows":324002,"skipped_no_igdb_id":565,"trash":296278,"wishlist":19803},
 "verdicts":["owned","wishlist","trash"]
 }
