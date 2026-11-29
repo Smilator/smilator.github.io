@@ -27723,11 +27723,13 @@
 [431348,41,1,"Pocket Pilots"],
 [431500,41,1,"Temppal: Overgeared"],
 [431545,53,1,"MechUp"],
+[431677,41,1,"Blunder Construction"],
 [431712,41,1,"Radio Rain"],
-[431718,41,1,"The Botanist and the Translator"]
+[431718,41,1,"The Botanist and the Translator"],
+[431816,41,1,"Bun Voyage"]
 ],
-"generated_at":"2026-11-29T09:48:41+00:00",
+"generated_at":"2026-11-29T09:55:52+00:00",
 "platforms":["3ds","atari2600","atari5200","atari7800","atomiswave","dos","dreamcast","gameandwatch","gamecube","gamegear","gb","gba","gbc","jaguar","lynx","mame","mastersystem","megadrive","model2","model3","n64","naomi","nes","ngp","ngpc","pokemini","ps2","ps3","psp","psvita","psx","saturn","sega32x","megacd","sg1000","snes","switch","triforce","vectrex","virtualboy","wii","windows","wswan","wswanc","xbox","xbox360","n64dd","nds","wiiu","ps4","xboxone","xboxseriesx","ps5","meta-quest-2","teknoparrot","famicom","fds","sfam","satellaview","casloopy","ngage","switch2","3do","meta-quest","psvr","psvr2","meta-quest-3"],
-"stats":{"duplicates_collapsed":134,"owned":7921,"rows":324004,"skipped_no_igdb_id":565,"trash":296280,"wishlist":19803},
+"stats":{"duplicates_collapsed":134,"owned":7921,"rows":324072,"skipped_no_igdb_id":565,"trash":296346,"wishlist":19805},
 "verdicts":["owned","wishlist","trash"]
 }
