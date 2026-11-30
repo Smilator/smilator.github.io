@@ -1,6 +1,6 @@
 {
 "format":2,
-"generated_at":"2026-11-30T07:18:54+00:00",
+"generated_at":"2026-11-30T07:21:04+00:00",
 "names":{
 "10":["Jade Empire: Special Edition","https://images.igdb.com/igdb/image/upload/t_cover_big/co21x0.jpg"],
 "100":["Need for Speed: ProStreet","https://images.igdb.com/igdb/image/upload/t_cover_big/co209l.jpg"],
@@ -200671,6 +200671,7 @@
 "432048":["Tales of Glory 4 : Ragnar\u00f6k","https://images.igdb.com/igdb/image/upload/t_720p/ar74nc.jpg"],
 "43205":["Mobile Suit Gundam: Federation vs. Zeon DX","https://images.igdb.com/igdb/image/upload/t_cover_big/co2ki6.jpg"],
 "432053":["Schachspiel Ultimate Online","https://images.igdb.com/igdb/image/upload/t_cover_big/codsns.jpg"],
+"432062":["Trashcan: Clean the Park","https://images.igdb.com/igdb/image/upload/t_cover_big/codso5.jpg"],
 "43207":["Hudson Selection Vol. 2: Star Soldier","https://images.igdb.com/igdb/image/upload/t_cover_big/co8180.jpg"],
 "43208":["Backyard Football '08","https://images.igdb.com/igdb/image/upload/t_cover_big/co8gi8.jpg"],
 "43209":["WWII: Tank Battles","https://images.igdb.com/igdb/image/upload/t_cover_big/nnklig3joa5ce7mpcolq.jpg"],
@@ -228697,7 +228698,7 @@
 "99996":["Grim Tales: The Heir","https://images.igdb.com/igdb/image/upload/t_cover_big/co48mo.jpg"]
 },
 "platforms":["3ds","atari2600","atari5200","atari7800","atomiswave","dos","dreamcast","gameandwatch","gamecube","gamegear","gb","gba","gbc","jaguar","lynx","mame","mastersystem","megadrive","model2","model3","n64","naomi","nes","ngp","ngpc","pokemini","ps2","ps3","psp","psvita","psx","saturn","sega32x","megacd","sg1000","snes","switch","triforce","vectrex","virtualboy","wii","windows","wswan","wswanc","xbox","xbox360","n64dd","nds","wiiu","ps4","xboxone","xboxseriesx","ps5","meta-quest-2","teknoparrot","famicom","fds","sfam","satellaview","casloopy","ngage","jaguarcd","switch2","3do","meta-quest","psvr","psvr2","meta-quest-3"],
-"stats":{"named":228693,"trash":296480},
+"stats":{"named":228694,"trash":296482},
 "trash":[
 [3,41],
 [4,41],
@@ -514411,6 +514412,7 @@
 [411849,39],
 [411850,41],
 [411852,41],
+[411856,36],
 [411856,41],
 [411858,41],
 [411864,41],
@@ -525178,6 +525180,7 @@
 [432046,41],
 [432047,41],
 [432048,41],
-[432053,41]
+[432053,41],
+[432062,41]
 ]
 }
