@@ -1,6 +1,6 @@
 {
 "format":1,
-"generated_at":"2026-11-29T09:55:53+00:00",
+"generated_at":"2026-11-30T06:43:56+00:00",
 "platforms":[
 {
 "auto_skip_igdb":false,
@@ -1289,14 +1289,14 @@
 {
 "auto_skip_igdb":false,
 "bios_required":null,
-"boxart_aspect_ratio":null,
+"boxart_aspect_ratio":"19 / 26",
 "extensions":null,
-"igdb_platform_id":null,
-"retrobat_name":"jaguarcd",
+"igdb_platform_id":410,
+"retrobat_name":"Atari Jaguar CD",
 "rom_subpath":"jaguarcd",
 "screenscraper_id":null,
 "slug":"jaguarcd",
-"tracked":false
+"tracked":true
 },
 {
 "auto_skip_igdb":false,
@@ -3947,13 +3947,25 @@
 "priority":5,
 "type":"ngage",
 "user_created":0
+},
+{
+"config":{
+"info_hash":"f2d8e66058b51a84cfa8a8dab07f589880fabef2",
+"magnet":"magnet:?xt=urn:btih:f2d8e66058b51a84cfa8a8dab07f589880fabef2&dn=Minerva_Myrient&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2F9.rarbg.com%3A2810%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2F95.107.48.115%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.files.fm%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Fvps02.net.orel.ru%3A80%2Fannounce&tr=https%3A%2F%2F1337.abcvg.info%3A443%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.sloppyta.co%3A443%2Fannounce&tr=udp%3A%2F%2F208.83.20.20%3A6969%2Fannounce&tr=udp%3A%2F%2F37.235.174.46%3A2710%2Fannounce&tr=udp%3A%2F%2F75.127.14.224%3A2710%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ffe.dealclub.de%3A6969%2Fannounce&tr=udp%3A%2F%2Fipv4.tracker.harry.lu%3A80%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fpublic.tracker.vraphim.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker.lanta-net.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.0x.tf%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.filemail.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.moeking.me%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.pomf.se%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.swateam.org.uk%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce"
+},
+"created_at":"2026-11-29 10:08:27.951926",
+"enabled":1,
+"name":"Atari Jaguar CD (Minerva Redump)",
+"priority":5,
+"type":"jaguarcd",
+"user_created":0
 }
 ],
 "stats":{
 "links":0,
 "platforms":253,
 "redacted_config_values":7,
-"sources":77,
-"tracked":67
+"sources":78,
+"tracked":68
 }
 }
