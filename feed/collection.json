@@ -25654,6 +25654,7 @@
 [304119,30,1,"Glint Glitters"],
 [304187,53,1,"Yeeps"],
 [304296,17,0,"Chase H.Q. II"],
+[304307,36,1,"Cozy Dungeons"],
 [304322,67,1,"Hitman 3 VR: Reloaded"],
 [304400,30,0,"Tekken"],
 [304537,52,1,"Port of Jumanah"],
@@ -27737,8 +27738,8 @@
 [431718,41,1,"The Botanist and the Translator"],
 [431816,41,1,"Bun Voyage"]
 ],
-"generated_at":"2026-12-01T06:45:13+00:00",
+"generated_at":"2026-12-01T06:59:44+00:00",
 "platforms":["3ds","atari2600","atari5200","atari7800","atomiswave","dos","dreamcast","gameandwatch","gamecube","gamegear","gb","gba","gbc","jaguar","lynx","mame","mastersystem","megadrive","model2","model3","n64","naomi","nes","ngp","ngpc","pokemini","ps2","ps3","psp","psvita","psx","saturn","sega32x","megacd","sg1000","snes","switch","triforce","vectrex","virtualboy","wii","windows","wswan","wswanc","xbox","xbox360","n64dd","nds","wiiu","ps4","xboxone","xboxseriesx","ps5","meta-quest-2","teknoparrot","famicom","fds","sfam","satellaview","casloopy","ngage","jaguarcd","switch2","3do","meta-quest","psvr","psvr2","meta-quest-3"],
-"stats":{"duplicates_collapsed":134,"owned":7922,"rows":324217,"skipped_no_igdb_id":565,"trash":296482,"wishlist":19813},
+"stats":{"duplicates_collapsed":134,"owned":7922,"rows":324390,"skipped_no_igdb_id":565,"trash":296654,"wishlist":19814},
 "verdicts":["owned","wishlist","trash"]
 }
