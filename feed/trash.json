@@ -1,6 +1,6 @@
 {
 "format":2,
-"generated_at":"2026-12-03T06:57:28+00:00",
+"generated_at":"2026-12-03T06:57:41+00:00",
 "names":{
 "10":["Jade Empire: Special Edition","https://images.igdb.com/igdb/image/upload/t_cover_big/co21x0.jpg"],
 "100":["Need for Speed: ProStreet","https://images.igdb.com/igdb/image/upload/t_cover_big/co209l.jpg"],
@@ -192341,6 +192341,7 @@
 "41600":["Forza Motorsport 4: Limited Collector's Edition","https://images.igdb.com/igdb/image/upload/t_cover_big/nbdwn8lyx6epgu7mfzri.jpg"],
 "416000":["Mycelium Protocol","https://images.igdb.com/igdb/image/upload/t_cover_big/coct8r.jpg"],
 "416003":["Terminal Reign","https://images.igdb.com/igdb/image/upload/t_cover_big/coct8f.jpg"],
+"416004":["Aibyou Sekai V: Subete ga Ai ni Itaru -Euphoria-","https://images.igdb.com/igdb/image/upload/t_720p/sc150jx.jpg"],
 "416005":["Cloudgazer: A Game About Watching Clouds","https://images.igdb.com/igdb/image/upload/t_cover_big/coctah.jpg"],
 "416006":["Mafia Hotel","https://images.igdb.com/igdb/image/upload/t_cover_big/coctro.jpg"],
 "416008":["Pegs of Hell","https://images.igdb.com/igdb/image/upload/t_cover_big/cocw5w.jpg"],
@@ -200575,6 +200576,7 @@
 "431504":["The Dream Sequence","https://images.igdb.com/igdb/image/upload/t_cover_big/codghe.jpg"],
 "431506":["Untangle the Internet","https://images.igdb.com/igdb/image/upload/t_cover_big/codght.jpg"],
 "431507":["UwUbUwU","https://images.igdb.com/igdb/image/upload/t_cover_big/codghu.jpg"],
+"431508":["Aibyou Sekai I Zeemenshu -After/Beforemath-","https://images.igdb.com/igdb/image/upload/t_cover_big/codghx.jpg"],
 "431509":["Scarlet Moon","https://images.igdb.com/igdb/image/upload/t_cover_big/codgi1.jpg"],
 "43151":["Roll Out","https://images.igdb.com/igdb/image/upload/t_cover_big/cobom6.jpg"],
 "431510":["Open Esport","https://images.igdb.com/igdb/image/upload/t_720p/sc16wfw.jpg"],
@@ -200877,6 +200879,7 @@
 "432240":["Before You Melt","https://images.igdb.com/igdb/image/upload/t_cover_big/codt44.jpg"],
 "432248":["The Glass Perimeter","https://images.igdb.com/igdb/image/upload/t_cover_big/codt2x.jpg"],
 "43225":["Jampack Winter 2002",""],
+"432256":["Agastache Rugosa","https://images.igdb.com/igdb/image/upload/t_cover_big/codt3l.jpg"],
 "432266":["Deadlight: A Zombie Chronicle","https://images.igdb.com/igdb/image/upload/t_cover_big/codt5e.jpg"],
 "432267":["Request Stop","https://images.igdb.com/igdb/image/upload/t_cover_big/codt6c.jpg"],
 "432269":["Bus Fever Party: The Original","https://images.igdb.com/igdb/image/upload/t_cover_big/codt5t.jpg"],
@@ -200963,6 +200966,7 @@
 "432490":["Slime, Get Out!","https://images.igdb.com/igdb/image/upload/t_cover_big/codtn1.jpg"],
 "432491":["Overnight Cleaning Duty",""],
 "43250":["Cabela's Big Game Hunter","https://images.igdb.com/igdb/image/upload/t_cover_big/co4sn3.jpg"],
+"432515":["Aita: The Dark Domain","https://images.igdb.com/igdb/image/upload/t_cover_big/codtyl.jpg"],
 "43252":["Agent Hugo: Lemoon Twist","https://images.igdb.com/igdb/image/upload/t_cover_big/co9pob.jpg"],
 "43254":["Lucinda Green's Equestrian Challenge","https://images.igdb.com/igdb/image/upload/t_cover_big/co45i7.jpg"],
 "43256":["Gecko Blaster","https://images.igdb.com/igdb/image/upload/t_cover_big/co2oqz.jpg"],
@@ -228963,7 +228967,7 @@
 "99996":["Grim Tales: The Heir","https://images.igdb.com/igdb/image/upload/t_cover_big/co48mo.jpg"]
 },
 "platforms":["3ds","atari2600","atari5200","atari7800","atomiswave","dos","dreamcast","gameandwatch","gamecube","gamegear","gb","gba","gbc","jaguar","lynx","mame","mastersystem","megadrive","model2","model3","n64","naomi","nes","ngp","ngpc","pokemini","ps2","ps3","psp","psvita","psx","saturn","sega32x","megacd","sg1000","snes","switch","triforce","vectrex","virtualboy","wii","windows","wswan","wswanc","xbox","xbox360","n64dd","nds","wiiu","ps4","xboxone","xboxseriesx","ps5","meta-quest-2","teknoparrot","famicom","fds","sfam","satellaview","casloopy","ngage","jaguarcd","switch2","3do","meta-quest","psvr","psvr2","meta-quest-3"],
-"stats":{"named":228959,"trash":296840},
+"stats":{"named":228963,"trash":296844},
 "trash":[
 [3,41],
 [4,41],
@@ -517357,6 +517361,7 @@
 [415999,41],
 [416000,41],
 [416003,41],
+[416004,41],
 [416005,41],
 [416006,41],
 [416008,41],
@@ -525483,6 +525488,7 @@
 [431504,41],
 [431506,41],
 [431507,41],
+[431508,41],
 [431509,41],
 [431510,41],
 [431511,41],
@@ -525729,6 +525735,7 @@
 [432235,36],
 [432240,41],
 [432248,41],
+[432256,41],
 [432266,41],
 [432267,41],
 [432269,41],
@@ -525804,6 +525811,7 @@
 [432489,41],
 [432490,41],
 [432491,41],
+[432515,41],
 [432567,41]
 ]
 }
