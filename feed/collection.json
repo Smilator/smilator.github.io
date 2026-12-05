@@ -21450,6 +21450,7 @@
 [140159,30,1,"Merriment Carrying Caravan"],
 [140478,15,1,"Galaxian3: Project Dragoon"],
 [140479,15,0,"Ridge Racer 2"],
+[140482,36,1,"Dude, Where Is My Beer?"],
 [140492,50,1,"SpellForce 3: Fallen God"],
 [140500,36,1,"Story of Seasons: Pioneers of Olive Town"],
 [140531,15,1,"Samurai"],
@@ -27780,8 +27781,8 @@
 [432882,41,1,"Thief: Reign of Ash"],
 [432893,41,1,"Gladiatoria"]
 ],
-"generated_at":"2026-12-05T07:57:07+00:00",
+"generated_at":"2026-12-05T07:59:08+00:00",
 "platforms":["3ds","atari2600","atari5200","atari7800","atomiswave","dos","dreamcast","gameandwatch","gamecube","gamegear","gb","gba","gbc","jaguar","lynx","mame","mastersystem","megadrive","model2","model3","n64","naomi","nes","ngp","ngpc","pokemini","ps2","ps3","psp","psvita","psx","saturn","sega32x","megacd","sg1000","snes","switch","triforce","vectrex","virtualboy","wii","windows","wswan","wswanc","xbox","xbox360","n64dd","nds","wiiu","ps4","xboxone","xboxseriesx","ps5","meta-quest-2","teknoparrot","famicom","fds","sfam","satellaview","casloopy","ngage","jaguarcd","switch2","3do","meta-quest","psvr","psvr2","meta-quest-3"],
-"stats":{"duplicates_collapsed":134,"owned":7922,"rows":325483,"skipped_no_igdb_id":565,"trash":297705,"wishlist":19856},
+"stats":{"duplicates_collapsed":134,"owned":7922,"rows":325488,"skipped_no_igdb_id":565,"trash":297709,"wishlist":19857},
 "verdicts":["owned","wishlist","trash"]
 }

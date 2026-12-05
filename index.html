@@ -493,11 +493,11 @@
 </div>
 <section id="stats" class="wrap" style="display:none"></section>
 <main class="wrap"><div id="feed"></div></main>
-<script src="data.js?v=c51013ce1922"></script>
+<script src="data.js?v=da619f17be4b"></script>
 <script>
   var GAMES = window.GAMES || [], PLATFORMS = window.PLATFORMS || [];
   var STATS = window.STATS || { owned: 0, wishlist: 0, unjudged: 0, trash: 0, byConsole: [] };
-  var LAST_PULL = "Updated 4 Dec 2026, 19:03";
+  var LAST_PULL = "Updated 5 Dec 2026, 08:58";
   // Trash is huge (100k+) — its own file, fetched only on the first search or
   // when the day-feed needs its per-day "trashed" accordions.
   var TRASH = [], trashState = 'none';  // none | loading | ready
@@ -505,7 +505,7 @@
     if (trashState === 'loading' || trashState === 'ready') return;
     trashState = 'loading';
     var sc = document.createElement('script');
-    sc.src = 'trash.js?v=66bbb704ded9';
+    sc.src = 'trash.js?v=7ef815e7ba4f';
     sc.onload = function () {
       TRASH = window.TRASH || [];
       // trash rows carry the merge key as `ig_id` to keep bytes down elsewhere.
