@@ -1,6 +1,6 @@
 {
 "format":2,
-"generated_at":"2026-12-05T09:35:16+00:00",
+"generated_at":"2026-12-05T09:36:40+00:00",
 "names":{
 "10":["Jade Empire: Special Edition","https://images.igdb.com/igdb/image/upload/t_cover_big/co21x0.jpg"],
 "100":["Need for Speed: ProStreet","https://images.igdb.com/igdb/image/upload/t_cover_big/co209l.jpg"],
@@ -200819,6 +200819,7 @@
 "430569":["Re2: I Rise Alone","https://images.igdb.com/igdb/image/upload/t_cover_big/codfku.jpg"],
 "43057":["Sangoku Hime: Senkou no Taika - Akatsuki no Haryuu","https://images.igdb.com/igdb/image/upload/t_cover_big/co57fa.jpg"],
 "430570":["Holiday Decorator","https://images.igdb.com/igdb/image/upload/t_cover_big/codev3.jpg"],
+"430571":["Anything Goes Derby","https://images.igdb.com/igdb/image/upload/t_cover_big/codv6c.jpg"],
 "430572":["Halloween Hellweave","https://images.igdb.com/igdb/image/upload/t_cover_big/codev5.jpg"],
 "430573":["Ghost Path","https://images.igdb.com/igdb/image/upload/t_cover_big/codev7.jpg"],
 "430574":["Deck of Robin Hood","https://images.igdb.com/igdb/image/upload/t_cover_big/codev9.jpg"],
@@ -202202,6 +202203,11 @@
 "433157":["Gyeonwoo's Love","https://images.igdb.com/igdb/image/upload/t_cover_big/codv4n.jpg"],
 "433158":["Road Survival: Bigger on the Inside","https://images.igdb.com/igdb/image/upload/t_cover_big/codv54.jpg"],
 "43316":["Jampack: Volume 12",""],
+"433161":["Dead Air","https://images.igdb.com/igdb/image/upload/t_cover_big/codv5n.jpg"],
+"433163":["Golemental","https://images.igdb.com/igdb/image/upload/t_cover_big/codv6h.jpg"],
+"433164":["Swords of the Savage Coast","https://images.igdb.com/igdb/image/upload/t_cover_big/codv5v.jpg"],
+"433166":["Rogoz Fishing","https://images.igdb.com/igdb/image/upload/t_cover_big/codv5x.jpg"],
+"433167":["A Knight's Fury: The Vaults of Venom","https://images.igdb.com/igdb/image/upload/t_cover_big/codv5z.jpg"],
 "43317":["Jampack: Volume 15",""],
 "4332":["Icebreaker","https://images.igdb.com/igdb/image/upload/t_cover_big/co1p59.jpg"],
 "43322":["Sonic the Hedgehog Chaos","https://images.igdb.com/igdb/image/upload/t_cover_big/co3kly.jpg"],
@@ -229614,6 +229620,7 @@
 "9890":["Phantasy Star Online Episode I & II","https://images.igdb.com/igdb/image/upload/t_cover_big/co96xu.jpg"],
 "98909":["Sega Ages 2500 Vol. 12: Puyo Puyo Tsuu Perfect Set","https://images.igdb.com/igdb/image/upload/t_cover_big/co6iu6.jpg"],
 "9891":["Tom Clancy's Rainbow Six 3","https://images.igdb.com/igdb/image/upload/t_cover_big/co1p3a.jpg"],
+"98912":["Future Pinball","https://images.igdb.com/igdb/image/upload/t_cover_big/co28ec.jpg"],
 "98913":["Alpha Storm","https://images.igdb.com/igdb/image/upload/t_cover_big/co279e.jpg"],
 "98916":["Pumuckls Abenteuer im Geisterschloss","https://images.igdb.com/igdb/image/upload/t_cover_big/co2kbp.jpg"],
 "98917":["CD-Man Version 2.0","https://images.igdb.com/igdb/image/upload/t_cover_big/co92lu.jpg"],
@@ -230228,7 +230235,7 @@
 "99996":["Grim Tales: The Heir","https://images.igdb.com/igdb/image/upload/t_cover_big/co48mo.jpg"]
 },
 "platforms":["3ds","atari2600","atari5200","atari7800","atomiswave","dos","dreamcast","gameandwatch","gamecube","gamegear","gb","gba","gbc","jaguar","lynx","mame","mastersystem","megadrive","model2","model3","n64","naomi","nes","ngp","ngpc","pokemini","ps2","ps3","psp","psvita","psx","saturn","sega32x","megacd","sg1000","snes","switch","triforce","vectrex","virtualboy","wii","windows","wswan","wswanc","xbox","xbox360","n64dd","nds","wiiu","ps4","xboxone","xboxseriesx","ps5","meta-quest-2","teknoparrot","famicom","fds","sfam","satellaview","casloopy","ngage","jaguarcd","switch2","3do","meta-quest","psvr","psvr2","meta-quest-3"],
-"stats":{"named":230224,"trash":298438},
+"stats":{"named":230231,"trash":298446},
 "trash":[
 [3,41],
 [4,41],
@@ -300621,6 +300628,7 @@
 [98898,41],
 [98898,50],
 [98909,26],
+[98912,41],
 [98913,5],
 [98916,12],
 [98917,5],
@@ -307668,6 +307676,7 @@
 [110150,41],
 [110151,41],
 [110153,41],
+[110154,36],
 [110154,41],
 [110156,41],
 [110157,41],
@@ -527407,6 +527416,7 @@
 [430568,41],
 [430569,41],
 [430570,41],
+[430571,41],
 [430572,50],
 [430572,51],
 [430573,41],
@@ -528667,6 +528677,11 @@
 [433149,41],
 [433154,41],
 [433157,41],
-[433158,41]
+[433158,41],
+[433161,41],
+[433163,41],
+[433164,41],
+[433166,41],
+[433167,41]
 ]
 }
