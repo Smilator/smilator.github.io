@@ -1,6 +1,6 @@
 {
 "format":2,
-"generated_at":"2026-12-06T09:00:29+00:00",
+"generated_at":"2026-12-06T09:58:32+00:00",
 "names":{
 "10":["Jade Empire: Special Edition","https://images.igdb.com/igdb/image/upload/t_cover_big/co21x0.jpg"],
 "100":["Need for Speed: ProStreet","https://images.igdb.com/igdb/image/upload/t_cover_big/co209l.jpg"],
@@ -202299,6 +202299,8 @@
 "433364":["Retro Pond","https://images.igdb.com/igdb/image/upload/t_cover_big/codvgp.jpg"],
 "433365":["PixelBoss: Shattered Depths","https://images.igdb.com/igdb/image/upload/t_cover_big/codvgr.jpg"],
 "433367":["Historia of the Three Kingdom","https://images.igdb.com/igdb/image/upload/t_cover_big/codvgt.jpg"],
+"433370":["Internet4","https://images.igdb.com/igdb/image/upload/t_cover_big/codvgv.jpg"],
+"433372":["Princess Ilyana: Night of Falling Grace","https://images.igdb.com/igdb/image/upload/t_cover_big/codvgz.jpg"],
 "4334":["Killing Time","https://images.igdb.com/igdb/image/upload/t_cover_big/co7tuz.jpg"],
 "43340":["XII Stag","https://images.igdb.com/igdb/image/upload/t_cover_big/offce3uijv2rdyvyspm4.jpg"],
 "43342":["Xyanide Resurrection","https://images.igdb.com/igdb/image/upload/t_cover_big/co7yue.jpg"],
@@ -230323,7 +230325,7 @@
 "99996":["Grim Tales: The Heir","https://images.igdb.com/igdb/image/upload/t_cover_big/co48mo.jpg"]
 },
 "platforms":["3ds","atari2600","atari5200","atari7800","atomiswave","dos","dreamcast","gameandwatch","gamecube","gamegear","gb","gba","gbc","jaguar","lynx","mame","mastersystem","megadrive","model2","model3","n64","naomi","nes","ngp","ngpc","pokemini","ps2","ps3","psp","psvita","psx","saturn","sega32x","megacd","sg1000","snes","switch","triforce","vectrex","virtualboy","wii","windows","wswan","wswanc","xbox","xbox360","n64dd","nds","wiiu","ps4","xboxone","xboxseriesx","ps5","meta-quest-2","teknoparrot","famicom","fds","sfam","satellaview","casloopy","ngage","jaguarcd","switch2","3do","meta-quest","psvr","psvr2","meta-quest-3"],
-"stats":{"named":230319,"trash":298572},
+"stats":{"named":230321,"trash":298574},
 "trash":[
 [3,41],
 [4,41],
@@ -528896,6 +528898,8 @@
 [433360,41],
 [433364,41],
 [433365,41],
-[433367,41]
+[433367,41],
+[433370,41],
+[433372,41]
 ]
 }
