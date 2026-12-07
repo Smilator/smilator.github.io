@@ -18662,6 +18662,7 @@
 [74011,56,1,"Fuuun Shaolin Kyo: Ankoku no Maou"],
 [74018,5,1,"The Beverly Hillbillies"],
 [74020,41,1,"SimTunes"],
+[74030,41,1,"Manhattan Chase"],
 [74033,5,1,"Psycho Killer"],
 [74038,57,1,"Dragon Ball Z: Super Goku-den - Kakusei-hen"],
 [74042,5,1,"Mr. Blobby"],
@@ -27823,8 +27824,8 @@
 [433333,41,1,"Daisy la Fleur"],
 [433377,41,1,"Wrong Turn: Welcome to Dark City"]
 ],
-"generated_at":"2026-12-06T10:03:56+00:00",
+"generated_at":"2026-12-07T03:52:13+00:00",
 "platforms":["3ds","atari2600","atari5200","atari7800","atomiswave","dos","dreamcast","gameandwatch","gamecube","gamegear","gb","gba","gbc","jaguar","lynx","mame","mastersystem","megadrive","model2","model3","n64","naomi","nes","ngp","ngpc","pokemini","ps2","ps3","psp","psvita","psx","saturn","sega32x","megacd","sg1000","snes","switch","triforce","vectrex","virtualboy","wii","windows","wswan","wswanc","xbox","xbox360","n64dd","nds","wiiu","ps4","xboxone","xboxseriesx","ps5","meta-quest-2","teknoparrot","famicom","fds","sfam","satellaview","casloopy","ngage","jaguarcd","switch2","3do","meta-quest","psvr","psvr2","meta-quest-3"],
-"stats":{"duplicates_collapsed":134,"owned":7922,"rows":326399,"skipped_no_igdb_id":565,"trash":298578,"wishlist":19899},
+"stats":{"duplicates_collapsed":134,"owned":7922,"rows":326400,"skipped_no_igdb_id":565,"trash":298578,"wishlist":19900},
 "verdicts":["owned","wishlist","trash"]
 }
