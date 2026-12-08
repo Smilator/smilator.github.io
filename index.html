@@ -498,6 +498,27 @@
   var GAMES = window.GAMES || [], PLATFORMS = window.PLATFORMS || [];
   var STATS = window.STATS || { owned: 0, wishlist: 0, unjudged: 0, trash: 0, byConsole: [] };
   var LAST_PULL = "Updated 8 Dec 2026, 09:54";
+  // "Request" on a trashed card: a no-cors POST to the Google Form's response
+  // endpoint (no account, no navigation). Frankenstein reads the form's sheet
+  // back on the next Sync into its Requested tab.
+  var VOTE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfck4TIVc3NTWdDp7M-Zt5P3My4eS5JJgov58ftG_aB87KC4Q/formResponse", VOTE_ENTRY_ID = "entry.1802538607";
+  function requestTrash(btn, key) {
+    try { if (localStorage.getItem('votedTrash_' + key) === '1') return; } catch (e) {}
+    try {
+      fetch(VOTE_FORM_URL, {
+        method: 'POST', mode: 'no-cors',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: VOTE_ENTRY_ID + '=' + encodeURIComponent(key)
+      }).catch(function () {});
+    } catch (e) {}
+    try { localStorage.setItem('votedTrash_' + key, '1'); } catch (e) {}
+    if (btn) {
+      btn.disabled = true;
+      btn.classList.add('voted');
+      btn.innerHTML = icon('check', 12) + 'Requested';
+    }
+  }
+  window.requestTrash = requestTrash;
   // Trash is huge (100k+) — its own file, fetched only on the first search or
   // when the day-feed needs its per-day "trashed" accordions.
   var TRASH = [], trashState = 'none';  // none | loading | ready
@@ -505,7 +526,7 @@
     if (trashState === 'loading' || trashState === 'ready') return;
     trashState = 'loading';
     var sc = document.createElement('script');
-    sc.src = 'trash.js?v=6a3b9f197bdc';
+    sc.src = 'trash.js?v=2f9ca8da92c4';
     sc.onload = function () {
       TRASH = window.TRASH || [];
       // trash rows carry the merge key as `ig_id` to keep bytes down elsewhere.
@@ -612,6 +633,7 @@
       var grp = map[key];
       if (!grp) { grp = { rep: g, bySlug: {}, rows: [], d: null, ts: null, key: key }; map[key] = grp; order.push(key); }
       if (g.d && (!grp.d || g.d > grp.d)) grp.d = g.d;
+      if (g.v && (!grp.v || g.v > grp.v)) grp.v = g.v;
       if (g.ts && (!grp.ts || g.ts > grp.ts)) grp.ts = g.ts;
       // prefer a rep that actually has a trailer / igdb slug for the card buttons
       if (!grp.rep.vid && g.vid) grp.rep.vid = g.vid;
@@ -693,6 +715,16 @@
     }
 
     var vote = '';
+    if (overall === 'trash') {
+      var voted = false;
+      try { voted = localStorage.getItem('votedTrash_' + grp.key) === '1'; } catch (e) {}
+      var vn = grp.v || 0;
+      vote = '<div class="mgc__req"><span class="mgc__votes num' + (vn ? '' : ' mgc__votes--zero') +
+        '" title="Requests to get it back from the trash">' + icon('thumb', 12) + vn + ' ' + (vn === 1 ? 'request' : 'requests') +
+        '</span><button class="btn-sm votebtn' + (voted ? ' voted' : '') + '" onclick="requestTrash(this,&#39;' +
+        esc(grp.key) + '&#39;)"' + (voted ? ' disabled' : '') + ' title="Ask for it back from the trash">' +
+        (voted ? icon('check', 12) + 'Requested' : 'Request') + '</button></div>';
+    }
     var trashOnly = overall === 'trash' && !state.platform;
     return '<div class="gc' + (overall === 'trash' ? ' gc--trash' : '') + '">' + art +
       '<div class="mgc__rows' + (trashOnly ? ' mgc__rows--trash' : '') + '">' + (trashOnly ? '' : rows) + vote + '</div></div>';
