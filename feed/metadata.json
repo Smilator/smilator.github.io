@@ -26638,6 +26638,6 @@
 },
 "fields":["name","desc","developer","publisher","genre","release_date","rating","players","igdb_slug","cover_url","igdb_video_id"],
 "format":2,
-"generated_at":"2026-12-08T09:05:12+00:00",
+"generated_at":"2026-12-09T06:18:01+00:00",
 "stats":{"games":26635,"with_cover":26473}
 }
