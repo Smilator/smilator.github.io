@@ -1,6 +1,6 @@
 {
 "format":2,
-"generated_at":"2026-12-09T19:16:01+00:00",
+"generated_at":"2026-12-10T06:45:55+00:00",
 "names":{
 "10":["Jade Empire: Special Edition","https://images.igdb.com/igdb/image/upload/t_cover_big/co21x0.jpg"],
 "100":["Need for Speed: ProStreet","https://images.igdb.com/igdb/image/upload/t_cover_big/co209l.jpg"],
@@ -202698,6 +202698,7 @@
 "434":["Red Dead Redemption","https://images.igdb.com/igdb/image/upload/t_cover_big/co2lcv.jpg"],
 "4340":["World Cup Golf: Professional Edition","https://images.igdb.com/igdb/image/upload/t_cover_big/coapeb.jpg"],
 "43404":["Neon Genesis Evangelion: Battle Orchestra","https://images.igdb.com/igdb/image/upload/t_cover_big/co2wlf.jpg"],
+"434066":["Twin Peaks: The Game","https://images.igdb.com/igdb/image/upload/t_cover_big/codwrr.jpg"],
 "43407":["Aria: The Natural ~Tooi Yume no Mirage~","https://images.igdb.com/igdb/image/upload/t_cover_big/cobr6s.jpg"],
 "43408":["Aria: The Origination ~Aoi Hoshi no El Cielo~","https://images.igdb.com/igdb/image/upload/t_cover_big/co4ybf.jpg"],
 "43409":["Devil May Cry 2: Limited Edition","https://images.igdb.com/igdb/image/upload/t_cover_big/co4knv.jpg"],
@@ -230689,7 +230690,7 @@
 "99996":["Grim Tales: The Heir","https://images.igdb.com/igdb/image/upload/t_cover_big/co48mo.jpg"]
 },
 "platforms":["3ds","atari2600","atari5200","atari7800","atomiswave","dos","dreamcast","gameandwatch","gamecube","gamegear","gb","gba","gbc","jaguar","lynx","mame","mastersystem","megadrive","model2","model3","n64","naomi","nes","ngp","ngpc","pokemini","ps2","ps3","psp","psvita","psx","saturn","sega32x","megacd","sg1000","snes","switch","triforce","vectrex","virtualboy","wii","windows","wswan","wswanc","xbox","xbox360","n64dd","nds","wiiu","ps4","xboxone","xboxseriesx","ps5","meta-quest-2","teknoparrot","famicom","fds","sfam","satellaview","casloopy","ngage","jaguarcd","switch2","3do","meta-quest","psvr","psvr2","meta-quest-3"],
-"stats":{"named":230685,"trash":298990},
+"stats":{"named":230686,"trash":298993},
 "trash":[
 [3,41],
 [4,41],
@@ -529680,6 +529681,9 @@
 [433983,41],
 [433984,41],
 [433985,41],
-[433989,41]
+[433989,41],
+[434066,41],
+[434066,51],
+[434066,52]
 ]
 }
