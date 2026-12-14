@@ -28031,12 +28031,11 @@
 [434692,41,1,"Parrying Man"],
 [434717,41,1,"Wreckholm"],
 [434724,41,1,"Round Table Rivals"],
-[434856,41,1,"D\u00e0hu\u00e0 Zh\u00e0ngu\u00f3 Online"],
 [434870,41,1,"Vara"],
 [434935,41,1,"Tiny Tenants"]
 ],
-"generated_at":"2026-12-14T07:08:57+00:00",
+"generated_at":"2026-12-14T07:24:31+00:00",
 "platforms":["3ds","atari2600","atari5200","atari7800","atomiswave","dos","dreamcast","gameandwatch","gamecube","gamegear","gb","gba","gbc","jaguar","lynx","mame","mastersystem","megadrive","model2","model3","n64","naomi","nes","ngp","ngpc","pokemini","ps2","ps3","psp","psvita","psx","saturn","sega32x","megacd","sg1000","snes","switch","triforce","vectrex","virtualboy","wii","windows","wswan","wswanc","xbox","xbox360","n64dd","nds","wiiu","ps4","xboxone","xboxseriesx","ps5","meta-quest-2","teknoparrot","famicom","fds","sfam","satellaview","casloopy","ngage","jaguarcd","switch2","3do","meta-quest","psvr","psvr2","meta-quest-3"],
-"stats":{"duplicates_collapsed":134,"owned":7922,"rows":327703,"skipped_no_igdb_id":565,"trash":299670,"wishlist":20111},
+"stats":{"duplicates_collapsed":134,"owned":7922,"rows":327703,"skipped_no_igdb_id":565,"trash":299671,"wishlist":20110},
 "verdicts":["owned","wishlist","trash"]
 }
