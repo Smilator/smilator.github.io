@@ -1,6 +1,6 @@
 {
 "format":2,
-"generated_at":"2026-12-16T07:02:03+00:00",
+"generated_at":"2026-12-16T07:04:03+00:00",
 "names":{
 "10":["Jade Empire: Special Edition","https://images.igdb.com/igdb/image/upload/t_cover_big/co21x0.jpg"],
 "100":["Need for Speed: ProStreet","https://images.igdb.com/igdb/image/upload/t_cover_big/co209l.jpg"],
@@ -203624,6 +203624,9 @@
 "43593":["Rock Band: Track Pack - Volume 1","https://images.igdb.com/igdb/image/upload/t_cover_big/co7ya8.jpg"],
 "435930":["Weird Summer: The Sunken Crown","https://images.igdb.com/igdb/image/upload/t_cover_big/codyz7.jpg"],
 "435931":["W\u00fam\u00edngzh\u011b","https://images.igdb.com/igdb/image/upload/t_cover_big/codyz9.jpg"],
+"435932":["Cinema Together","https://images.igdb.com/igdb/image/upload/t_cover_big/codyzb.jpg"],
+"435933":["Desktop Cozy Cat Tree","https://images.igdb.com/igdb/image/upload/t_cover_big/codyzc.jpg"],
+"435944":["Tontics: Gallery Heist",""],
 "43596":["Dai Senryaku VII: Modern Military Tactics Exceed","https://images.igdb.com/igdb/image/upload/t_cover_big/coaac3.jpg"],
 "43601":["Hidden invasion","https://images.igdb.com/igdb/image/upload/t_cover_big/co9ec4.jpg"],
 "43604":["Deadly Strike","https://images.igdb.com/igdb/image/upload/t_cover_big/co6882.jpg"],
@@ -231525,7 +231528,7 @@
 "99996":["Grim Tales: The Heir","https://images.igdb.com/igdb/image/upload/t_cover_big/co48mo.jpg"]
 },
 "platforms":["3ds","atari2600","atari5200","atari7800","atomiswave","dos","dreamcast","gameandwatch","gamecube","gamegear","gb","gba","gbc","jaguar","lynx","mame","mastersystem","megadrive","model2","model3","n64","naomi","nes","ngp","ngpc","pokemini","ps2","ps3","psp","psvita","psx","saturn","sega32x","megacd","sg1000","snes","switch","triforce","vectrex","virtualboy","wii","windows","wswan","wswanc","xbox","xbox360","n64dd","nds","wiiu","ps4","xboxone","xboxseriesx","ps5","meta-quest-2","teknoparrot","famicom","fds","sfam","satellaview","casloopy","ngage","jaguarcd","switch2","3do","meta-quest","psvr","psvr2","meta-quest-3"],
-"stats":{"named":231521,"trash":300020},
+"stats":{"named":231524,"trash":300023},
 "trash":[
 [3,41],
 [4,41],
@@ -531546,6 +531549,9 @@
 [435917,41],
 [435924,41],
 [435930,41],
-[435931,41]
+[435931,41],
+[435932,41],
+[435933,41],
+[435944,41]
 ]
 }
