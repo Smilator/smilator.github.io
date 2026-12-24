@@ -1,6 +1,6 @@
 {
 "format":2,
-"generated_at":"2026-12-24T07:33:23+00:00",
+"generated_at":"2026-12-24T07:34:48+00:00",
 "names":{
 "10":["Jade Empire: Special Edition","https://images.igdb.com/igdb/image/upload/t_cover_big/co21x0.jpg"],
 "100":["Need for Speed: ProStreet","https://images.igdb.com/igdb/image/upload/t_cover_big/co209l.jpg"],
@@ -198766,6 +198766,7 @@
 "426205":["Maybe... I'll Go to the Beach","https://images.igdb.com/igdb/image/upload/t_cover_big/cod8ux.jpg"],
 "426208":["Mysteries of the Mind: Coma - Collector's Edition",""],
 "42621":["The Firemen","https://images.igdb.com/igdb/image/upload/t_cover_big/co2isj.jpg"],
+"426210":["100 Raft Cats","https://images.igdb.com/igdb/image/upload/t_cover_big/codj2e.jpg"],
 "426211":["Hang Down","https://images.igdb.com/igdb/image/upload/t_cover_big/cod920.jpg"],
 "426213":["Knock Twice","https://images.igdb.com/igdb/image/upload/t_cover_big/cod8v4.jpg"],
 "426218":["Mysterium: Lake Bliss - Collector's Edition",""],
@@ -204043,9 +204044,11 @@
 "43724":["Disney's Pooh's Party Game: In Search of the Treasure","https://images.igdb.com/igdb/image/upload/t_cover_big/coa4ub.jpg"],
 "43725":["Premier Manager 2000","https://images.igdb.com/igdb/image/upload/t_cover_big/ocgkly0dg7apluvimoco.jpg"],
 "43731":["Winnie the Pooh: Preschool","https://images.igdb.com/igdb/image/upload/t_cover_big/co8z69.jpg"],
+"437311":["10 Calls","https://images.igdb.com/igdb/image/upload/t_cover_big/coe0la.jpg"],
 "43732":["Winnie the Pooh: Kindergarten","https://images.igdb.com/igdb/image/upload/t_cover_big/co4zka.jpg"],
 "43735":["Olympic Summer Games: Atlanta '96","https://images.igdb.com/igdb/image/upload/t_cover_big/co2m8x.jpg"],
 "43736":["Rollcage: Limited Edition","https://images.igdb.com/igdb/image/upload/t_cover_big/co6g9d.jpg"],
+"437387":["1001 Lives",""],
 "43739":["Crossroad Crisis","https://images.igdb.com/igdb/image/upload/t_cover_big/co2g6q.jpg"],
 "4374":["Pyramid Magic II","https://images.igdb.com/igdb/image/upload/t_cover_big/co2mhs.jpg"],
 "43740":["Pinball Power","https://images.igdb.com/igdb/image/upload/t_cover_big/cob3ne.jpg"],
@@ -204063,6 +204066,7 @@
 "43765":["Player Manager 98/99",""],
 "43766":["Army Men: Omega Soldier","https://images.igdb.com/igdb/image/upload/t_cover_big/co6t2d.jpg"],
 "43771":["Motocross Mania","https://images.igdb.com/igdb/image/upload/t_cover_big/co2ek9.jpg"],
+"437739":["1000 Princes 2: Loving You Is My Duty","https://images.igdb.com/igdb/image/upload/t_cover_big/coe12h.jpg"],
 "43774":["Galaxian3","https://images.igdb.com/igdb/image/upload/t_cover_big/cobxl7.jpg"],
 "43776":["Peter Jacobsen's Golden Tee Golf","https://images.igdb.com/igdb/image/upload/t_cover_big/co2qy2.jpg"],
 "43777":["Mobile Armor","https://images.igdb.com/igdb/image/upload/t_cover_big/coav1j.jpg"],
@@ -204077,6 +204081,7 @@
 "43789":["Sports Superbike","https://images.igdb.com/igdb/image/upload/t_cover_big/co2ogi.jpg"],
 "4379":["Batman Returns","https://images.igdb.com/igdb/image/upload/t_cover_big/co3zck.jpg"],
 "43790":["The F.A. Premier League Stars","https://images.igdb.com/igdb/image/upload/t_cover_big/co8ef0.jpg"],
+"437917":["A Chat with Naila","https://images.igdb.com/igdb/image/upload/t_cover_big/coe17t.jpg"],
 "43794":["Virus: It is Aware","https://images.igdb.com/igdb/image/upload/t_cover_big/coa5ow.jpg"],
 "43796":["Expert","https://images.igdb.com/igdb/image/upload/t_cover_big/co4epz.jpg"],
 "43797":["Exector","https://images.igdb.com/igdb/image/upload/t_cover_big/cod0er.jpg"],
@@ -204088,6 +204093,7 @@
 "43806":["Rascal Racers","https://images.igdb.com/igdb/image/upload/t_cover_big/co7yej.jpg"],
 "43807":["Arkanoid R 2000","https://images.igdb.com/igdb/image/upload/t_cover_big/co9gys.jpg"],
 "43808":["Zero Divide 2","https://images.igdb.com/igdb/image/upload/t_cover_big/co9j2g.jpg"],
+"438095":["10 Million Blocks","https://images.igdb.com/igdb/image/upload/t_cover_big/coe1fk.jpg"],
 "4381":["Madden NFL '94","https://images.igdb.com/igdb/image/upload/t_cover_big/co4e7x.jpg"],
 "43810":["Twin Goddesses","https://images.igdb.com/igdb/image/upload/t_cover_big/co7x6z.jpg"],
 "43812":["Simple Characters 2000 Series Vol. 03: Kamen Rider - The Bike Race","https://images.igdb.com/igdb/image/upload/t_cover_big/co7jye.jpg"],
@@ -231887,7 +231893,7 @@
 "99996":["Grim Tales: The Heir","https://images.igdb.com/igdb/image/upload/t_cover_big/co48mo.jpg"]
 },
 "platforms":["3ds","atari2600","atari5200","atari7800","atomiswave","dos","dreamcast","gameandwatch","gamecube","gamegear","gb","gba","gbc","jaguar","lynx","mame","mastersystem","megadrive","model2","model3","n64","naomi","nes","ngp","ngpc","pokemini","ps2","ps3","psp","psvita","psx","saturn","sega32x","megacd","sg1000","snes","switch","triforce","vectrex","virtualboy","wii","windows","wswan","wswanc","xbox","xbox360","n64dd","nds","wiiu","ps4","xboxone","xboxseriesx","ps5","meta-quest-2","teknoparrot","famicom","fds","sfam","satellaview","casloopy","ngage","jaguarcd","switch2","3do","meta-quest","psvr","psvr2","meta-quest-3"],
-"stats":{"named":231883,"trash":300455},
+"stats":{"named":231889,"trash":300460},
 "trash":[
 [3,41],
 [4,41],
@@ -527399,6 +527405,7 @@
 [426195,41],
 [426205,41],
 [426208,41],
+[426210,41],
 [426211,41],
 [426213,41],
 [426218,41],
@@ -532343,6 +532350,10 @@
 [436631,41],
 [436632,41],
 [436633,41],
-[436636,41]
+[436636,41],
+[437311,41],
+[437387,41],
+[437739,41],
+[438095,41]
 ]
 }
