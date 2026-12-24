@@ -1,6 +1,6 @@
 {
 "format":2,
-"generated_at":"2026-12-24T07:34:48+00:00",
+"generated_at":"2026-12-24T07:34:58+00:00",
 "names":{
 "10":["Jade Empire: Special Edition","https://images.igdb.com/igdb/image/upload/t_cover_big/co21x0.jpg"],
 "100":["Need for Speed: ProStreet","https://images.igdb.com/igdb/image/upload/t_cover_big/co209l.jpg"],
@@ -204043,6 +204043,7 @@
 "43720":["Monster Bass","https://images.igdb.com/igdb/image/upload/t_cover_big/co5ntl.jpg"],
 "43724":["Disney's Pooh's Party Game: In Search of the Treasure","https://images.igdb.com/igdb/image/upload/t_cover_big/coa4ub.jpg"],
 "43725":["Premier Manager 2000","https://images.igdb.com/igdb/image/upload/t_cover_big/ocgkly0dg7apluvimoco.jpg"],
+"437257":["A Game About Cleaning a River",""],
 "43731":["Winnie the Pooh: Preschool","https://images.igdb.com/igdb/image/upload/t_cover_big/co8z69.jpg"],
 "437311":["10 Calls","https://images.igdb.com/igdb/image/upload/t_cover_big/coe0la.jpg"],
 "43732":["Winnie the Pooh: Kindergarten","https://images.igdb.com/igdb/image/upload/t_cover_big/co4zka.jpg"],
@@ -204054,6 +204055,7 @@
 "43740":["Pinball Power","https://images.igdb.com/igdb/image/upload/t_cover_big/cob3ne.jpg"],
 "43742":["Dreams to Reality","https://images.igdb.com/igdb/image/upload/t_cover_big/co5rif.jpg"],
 "43744":["Beatmania: The Sound of Tokyo","https://images.igdb.com/igdb/image/upload/t_cover_big/co964e.jpg"],
+"437469":["A Lot of Snow","https://images.igdb.com/igdb/image/upload/t_cover_big/coe0sj.jpg"],
 "43747":["Chris Kamara's Street Soccer","https://images.igdb.com/igdb/image/upload/t_cover_big/rajuymslmqpwwyivp2zb.jpg"],
 "43751":["Golden Nugget","https://images.igdb.com/igdb/image/upload/t_cover_big/co47qd.jpg"],
 "43752":["Pipe Dreams 3D","https://images.igdb.com/igdb/image/upload/t_cover_big/co5zdg.jpg"],
@@ -231893,7 +231895,7 @@
 "99996":["Grim Tales: The Heir","https://images.igdb.com/igdb/image/upload/t_cover_big/co48mo.jpg"]
 },
 "platforms":["3ds","atari2600","atari5200","atari7800","atomiswave","dos","dreamcast","gameandwatch","gamecube","gamegear","gb","gba","gbc","jaguar","lynx","mame","mastersystem","megadrive","model2","model3","n64","naomi","nes","ngp","ngpc","pokemini","ps2","ps3","psp","psvita","psx","saturn","sega32x","megacd","sg1000","snes","switch","triforce","vectrex","virtualboy","wii","windows","wswan","wswanc","xbox","xbox360","n64dd","nds","wiiu","ps4","xboxone","xboxseriesx","ps5","meta-quest-2","teknoparrot","famicom","fds","sfam","satellaview","casloopy","ngage","jaguarcd","switch2","3do","meta-quest","psvr","psvr2","meta-quest-3"],
-"stats":{"named":231889,"trash":300460},
+"stats":{"named":231891,"trash":300463},
 "trash":[
 [3,41],
 [4,41],
@@ -532351,9 +532353,12 @@
 [436632,41],
 [436633,41],
 [436636,41],
+[437257,41],
 [437311,41],
 [437387,41],
+[437469,41],
 [437739,41],
+[437917,41],
 [438095,41]
 ]
 }
