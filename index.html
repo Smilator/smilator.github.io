@@ -493,11 +493,11 @@
 </div>
 <section id="stats" class="wrap" style="display:none"></section>
 <main class="wrap"><div id="feed"></div></main>
-<script src="data.js?v=920d0b7aeaaf"></script>
+<script src="data.js?v=8ca829e7cf2e"></script>
 <script>
   var GAMES = window.GAMES || [], PLATFORMS = window.PLATFORMS || [];
   var STATS = window.STATS || { owned: 0, wishlist: 0, unjudged: 0, trash: 0, byConsole: [] };
-  var LAST_PULL = "Updated 19 Dec 2026, 10:23";
+  var LAST_PULL = "Updated 24 Dec 2026, 08:33";
   // "Request" on a trashed card: a no-cors POST to the Google Form's response
   // endpoint (no account, no navigation). Frankenstein reads the form's sheet
   // back on the next Sync into its Requested tab.
@@ -526,7 +526,7 @@
     if (trashState === 'loading' || trashState === 'ready') return;
     trashState = 'loading';
     var sc = document.createElement('script');
-    sc.src = 'trash.js?v=0fec1fc5e568';
+    sc.src = 'trash.js?v=54f8bef2c192';
     sc.onload = function () {
       TRASH = window.TRASH || [];
       // trash rows carry the merge key as `ig_id` to keep bytes down elsewhere.
