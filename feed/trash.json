@@ -1,6 +1,6 @@
 {
 "format":2,
-"generated_at":"2026-12-29T15:47:41+00:00",
+"generated_at":"2026-12-29T15:51:58+00:00",
 "names":{
 "10":["Jade Empire: Special Edition","https://images.igdb.com/igdb/image/upload/t_cover_big/co21x0.jpg"],
 "100":["Need for Speed: ProStreet","https://images.igdb.com/igdb/image/upload/t_cover_big/co209l.jpg"],
@@ -77766,6 +77766,7 @@
 "23188":["Immortal Redneck","https://images.igdb.com/igdb/image/upload/t_cover_big/co24w4.jpg"],
 "2319":["Pok\u00e9mon Mystery Dungeon: Red Rescue Team","https://images.igdb.com/igdb/image/upload/t_cover_big/co21em.jpg"],
 "23193":["Battlerite","https://images.igdb.com/igdb/image/upload/t_cover_big/kstinhm9b9avnzucctje.jpg"],
+"231934":["Melon Sandbox","https://images.igdb.com/igdb/image/upload/t_cover_big/coe2v1.jpg"],
 "23194":["Nasty Neighbors: No Picnic for Celebrity","https://images.igdb.com/igdb/image/upload/t_cover_big/co6j9b.jpg"],
 "23195":["Pranksterz: From Russia With Love","https://images.igdb.com/igdb/image/upload/t_cover_big/uzw9loj5do7k42zbbm2v.jpg"],
 "23196":["Pranksterz: No Rest for the Wicked","https://images.igdb.com/igdb/image/upload/t_cover_big/l8xuagyt8orwdwyxp2j5.jpg"],
@@ -205523,6 +205524,7 @@
 "43901":["Tunguska: Legend of Faith","https://images.igdb.com/igdb/image/upload/t_cover_big/zwjtotsv7tfp0z9bwerf.jpg"],
 "43902":["TinTin: Destination Adventure","https://images.igdb.com/igdb/image/upload/t_cover_big/co8xzd.jpg"],
 "43903":["Little Princess: Marl Oukoku no Ningyou Hime 2","https://images.igdb.com/igdb/image/upload/t_cover_big/co7opv.jpg"],
+"439047":["Nightmare Tapes: Nuntius","https://images.igdb.com/igdb/image/upload/t_cover_big/coe2lv.jpg"],
 "43905":["Super Tokusatsu Taisen 2001","https://images.igdb.com/igdb/image/upload/t_cover_big/enkkwqua02onhojfbqki.jpg"],
 "43908":["Shin Super Robot Taisen","https://images.igdb.com/igdb/image/upload/t_cover_big/cobngg.jpg"],
 "43909":["Who Wants to Be a Millionaire: 3rd Edition","https://images.igdb.com/igdb/image/upload/t_cover_big/co7ye2.jpg"],
@@ -233274,7 +233276,7 @@
 "99996":["Grim Tales: The Heir","https://images.igdb.com/igdb/image/upload/t_cover_big/co48mo.jpg"]
 },
 "platforms":["3ds","atari2600","atari5200","atari7800","atomiswave","dos","dreamcast","gameandwatch","gamecube","gamegear","gb","gba","gbc","jaguar","lynx","mame","mastersystem","megadrive","model2","model3","n64","naomi","nes","ngp","ngpc","pokemini","ps2","ps3","psp","psvita","psx","saturn","sega32x","megacd","sg1000","snes","switch","triforce","vectrex","virtualboy","wii","windows","wswan","wswanc","xbox","xbox360","n64dd","nds","wiiu","ps4","xboxone","xboxseriesx","ps5","meta-quest-2","teknoparrot","famicom","fds","sfam","satellaview","casloopy","ngage","jaguarcd","switch2","3do","meta-quest","psvr","psvr2","meta-quest-3"],
-"stats":{"named":233270,"trash":301965},
+"stats":{"named":233272,"trash":301971},
 "trash":[
 [3,41],
 [4,41],
@@ -242177,7 +242179,8 @@
 [7038,45],
 [7038,54],
 [7039,45],
-[7040,30],
+[7040,27],
+[7040,28],
 [7040,31],
 [7040,32],
 [7040,41],
@@ -275029,6 +275032,7 @@
 [44869,41],
 [44874,30],
 [44877,27],
+[44877,28],
 [44877,41],
 [44878,27],
 [44878,28],
@@ -399384,6 +399388,7 @@
 [231867,40],
 [231870,41],
 [231871,41],
+[231934,41],
 [231960,41],
 [231960,52],
 [231975,36],
@@ -419024,10 +419029,10 @@
 [263550,36],
 [263551,36],
 [263552,36],
-[263553,36],
 [263553,41],
 [263553,49],
 [263553,50],
+[263553,52],
 [263554,36],
 [263555,36],
 [263556,36],
@@ -535240,6 +535245,9 @@
 [438956,41],
 [438958,41],
 [438959,41],
-[438962,41]
+[438962,41],
+[439047,41],
+[439047,52],
+[439047,66]
 ]
 }
