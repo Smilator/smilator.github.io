@@ -1,6 +1,6 @@
 {
 "format":2,
-"generated_at":"2026-12-31T09:10:34+00:00",
+"generated_at":"2026-12-31T16:08:38+00:00",
 "names":{
 "10":["Jade Empire: Special Edition","https://images.igdb.com/igdb/image/upload/t_cover_big/co21x0.jpg"],
 "100":["Need for Speed: ProStreet","https://images.igdb.com/igdb/image/upload/t_cover_big/co209l.jpg"],
@@ -103584,7 +103584,7 @@
 "278830":["Topa ou N\u00e3o Topa","https://images.igdb.com/igdb/image/upload/t_cover_big/co7ft1.jpg"],
 "278831":["Fight Ippatsu! Juuden-Chan!! CC","https://images.igdb.com/igdb/image/upload/t_cover_big/co7ft2.jpg"],
 "278832":["O Sombrio: A Voz das Almas","https://images.igdb.com/igdb/image/upload/t_cover_big/coc6z1.jpg"],
-"278834":["Oh Balls Merge",""],
+"278834":["Oh Balls Merge","https://images.igdb.com/igdb/image/upload/t_cover_big/codg94.jpg"],
 "278837":["Fortnite: Chapter 5 - Underground","https://images.igdb.com/igdb/image/upload/t_cover_big/co7fwb.jpg"],
 "278841":["Apprentice Deluxe","https://images.igdb.com/igdb/image/upload/t_cover_big/co7fu3.jpg"],
 "278848":["Alex Ferguson's Player Manager 2002","https://images.igdb.com/igdb/image/upload/t_cover_big/co7fu9.jpg"],
@@ -146641,7 +146641,7 @@
 "343516":["Apex Heroines: Ultimate Edition",""],
 "343517":["Fuga: Melodies of Steel 3 - Deluxe Edition",""],
 "343518":["Fuga: Melodies of Steel 3 - Deluxe Edition Upgrade Pack","https://images.igdb.com/igdb/image/upload/t_cover_big/coa4r0.jpg"],
-"343519":["Fuga: Melodies of Steel 3 - Ultimate Edition",""],
+"343519":["Fuga: Melodies of Steel 3 - Ultimate Edition","https://images.igdb.com/igdb/image/upload/t_cover_big/coe3ey.jpg"],
 "34352":["Lighthockey","https://images.igdb.com/igdb/image/upload/t_cover_big/cob880.jpg"],
 "343520":["Story of Seasons: Grand Bazaar - Super Digital Deluxe Edition",""],
 "343521":["Detective Bundle 4 in 1",""],
@@ -233620,7 +233620,7 @@
 "99996":["Grim Tales: The Heir","https://images.igdb.com/igdb/image/upload/t_cover_big/co48mo.jpg"]
 },
 "platforms":["3ds","atari2600","atari5200","atari7800","atomiswave","dos","dreamcast","gameandwatch","gamecube","gamegear","gb","gba","gbc","jaguar","lynx","mame","mastersystem","megadrive","model2","model3","n64","naomi","nes","ngp","ngpc","pokemini","ps2","ps3","psp","psvita","psx","saturn","sega32x","megacd","sg1000","snes","switch","triforce","vectrex","virtualboy","wii","windows","wswan","wswanc","xbox","xbox360","n64dd","nds","wiiu","ps4","xboxone","xboxseriesx","ps5","meta-quest-2","teknoparrot","famicom","fds","sfam","satellaview","casloopy","ngage","jaguarcd","switch2","3do","meta-quest","psvr","psvr2","meta-quest-3"],
-"stats":{"named":233616,"trash":302350},
+"stats":{"named":233616,"trash":302349},
 "trash":[
 [3,41],
 [4,41],
@@ -417994,7 +417994,6 @@
 [261151,41],
 [261152,41],
 [261153,41],
-[261154,36],
 [261154,49],
 [261154,50],
 [261154,51],

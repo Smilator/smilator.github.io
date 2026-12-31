@@ -1,13 +1,13 @@
 {
-    "generated_at":  "2026-12-31T09:10:37.0187331Z",
+    "generated_at":  "2026-12-31T16:08:40.7491192Z",
     "files":  {
                   "collection":  "collection.json",
                   "seed":  "seed.json",
                   "metadata":  "metadata.json"
               },
     "sizes_bytes":  {
-                        "metadata.json":  18787279,
-                        "collection.json":  1090795,
+                        "metadata.json":  18788105,
+                        "collection.json":  1090829,
                         "seed.json":  112638
                     }
 }

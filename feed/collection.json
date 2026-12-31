@@ -24688,6 +24688,7 @@
 [261086,36,1,"The King of Fighters XIII: Global Match"],
 [261147,36,1,"Corpse Party II: Darkness Distortion"],
 [261148,52,1,"Teenage Mutant Ninja Turtles: The Last Ronin"],
+[261154,36,0,"Let's Sing 2024"],
 [261196,53,1,"Does it Stack?"],
 [261269,52,1,"BlazBlue: Entropy Effect"],
 [261391,11,0,"The Barbie Diaries : High School Mystery"],
@@ -28151,8 +28152,8 @@
 [439189,53,1,"Skatebots"],
 [439200,41,1,"Rooklite"]
 ],
-"generated_at":"2026-12-31T09:10:34+00:00",
+"generated_at":"2026-12-31T16:08:38+00:00",
 "platforms":["3ds","atari2600","atari5200","atari7800","atomiswave","dos","dreamcast","gameandwatch","gamecube","gamegear","gb","gba","gbc","jaguar","lynx","mame","mastersystem","megadrive","model2","model3","n64","naomi","nes","ngp","ngpc","pokemini","ps2","ps3","psp","psvita","psx","saturn","sega32x","megacd","sg1000","snes","switch","triforce","vectrex","virtualboy","wii","windows","wswan","wswanc","xbox","xbox360","n64dd","nds","wiiu","ps4","xboxone","xboxseriesx","ps5","meta-quest-2","teknoparrot","famicom","fds","sfam","satellaview","casloopy","ngage","jaguarcd","switch2","3do","meta-quest","psvr","psvr2","meta-quest-3"],
-"stats":{"duplicates_collapsed":134,"owned":7922,"rows":330499,"skipped_no_igdb_id":565,"trash":302350,"wishlist":20227},
+"stats":{"duplicates_collapsed":134,"owned":7923,"rows":330499,"skipped_no_igdb_id":565,"trash":302349,"wishlist":20227},
 "verdicts":["owned","wishlist","trash"]
 }
